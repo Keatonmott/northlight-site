@@ -1,3 +1,6 @@
+# Northlight Security Group
 User-agent: *
 Allow: /
+Disallow: /404.html
+
 Sitemap: https://northlightsecuritygroup.com/sitemap.xml

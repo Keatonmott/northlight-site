@@ -3004,3 +3004,135 @@ textarea:focus {
     border-radius: 0;
   }
 }
+
+/* ---------- Founder portrait ---------- */
+.portrait {
+  margin: 0;
+  max-width: 360px;
+}
+.portrait img,
+.portrait__placeholder {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.portrait__placeholder {
+  display: grid;
+  place-items: center;
+  background: linear-gradient(160deg, var(--night-700, #16263b), var(--night-900, #0b1626));
+  color: var(--aurora);
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 8vw, 4.5rem);
+  letter-spacing: 0.04em;
+}
+.portrait figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: var(--s3, 12px);
+  font-size: 0.9375rem;
+  color: var(--fg-soft);
+}
+.portrait figcaption strong {
+  color: var(--fg);
+}
+
+/* ---------- Footer legal links ---------- */
+.site-footer__legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2, 8px) var(--s4, 16px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.site-footer__legal a,
+.site-footer__legal .linklike {
+  color: var(--mist);
+}
+.site-footer__legal a:hover,
+.site-footer__legal .linklike:hover {
+  color: var(--snow);
+}
+
+/* A button that reads as a link. */
+.linklike {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+  cursor: pointer;
+}
+.linklike:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: var(--focus-offset);
+}
+
+/* ---------- Legal pages ---------- */
+.legal .table-wrap {
+  overflow-x: auto;
+  margin: var(--s4, 16px) 0;
+}
+.legal-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+.legal-table th,
+.legal-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--hair);
+  text-align: left;
+  vertical-align: top;
+}
+.legal-table th {
+  color: var(--fg);
+  font-weight: 600;
+}
+
+/* ---------- Analytics consent banner ---------- */
+.consent {
+  position: fixed;
+  z-index: 50;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  max-width: 720px;
+  margin: 0 auto;
+  border-radius: var(--radius);
+  background-color: var(--night-900, #0b1626);
+  color: var(--snow);
+  box-shadow: 0 16px 40px -12px rgba(0, 0, 0, 0.45);
+  border-top: 2px solid var(--aurora);
+}
+.consent__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  padding: 16px 20px;
+}
+.consent__text {
+  margin: 0;
+  flex: 1 1 320px;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--mist);
+}
+.consent__text a {
+  color: var(--aurora-hi);
+}
+.consent__actions {
+  display: flex;
+  gap: 10px;
+}
+@media print {
+  .consent { display: none; }
+}
