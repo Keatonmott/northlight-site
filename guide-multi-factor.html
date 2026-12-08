@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multi-factor sign-in, explained | Northlight Security Group</title>
+<meta name="description" content="What multi-factor sign-in is, where to turn it on first, how the methods compare, and how to avoid getting locked out.">
+<link rel="canonical" href="https://northlightsecuritygroup.com/guide-multi-factor.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Northlight Security Group">
+<meta property="og:title" content="Multi-factor sign-in, explained | Northlight Security Group">
+<meta property="og:description" content="What multi-factor sign-in is, where to turn it on first, how the methods compare, and how to avoid getting locked out.">
+<meta property="og:url" content="https://northlightsecuritygroup.com/guide-multi-factor.html">
+<meta name="theme-color" content="#0b1626">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<!-- header:start -->
+<header class="site-header surface-night">
+  <div class="wrap site-header__row">
+    <a class="brand" href="index.html" aria-label="Northlight Security Group, home">
+      <svg class="brand__mark" viewBox="0 0 48 48" width="32" height="32" aria-hidden="true" focusable="false"><path d="M5.21 24.16 A20 20 0 0 1 20.53 11.3 M27.47 11.3 A20 20 0 0 1 42.79 24.16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity=".6"/><path d="M24 3 L26.6 19.4 L37 22 L26.6 24.6 L24 39 L21.4 24.6 L11 22 L21.4 19.4 Z" fill="currentColor"/></svg>
+      <span class="brand__text">
+        <span class="brand__name">Northlight</span>
+        <span class="brand__sub">Security Group</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+      <span class="nav-toggle__icon" aria-hidden="true"></span>
+      <span>Menu</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul class="site-nav__list">
+          <li><a href="services.html">Services</a></li>
+          <li><a href="approach.html">Approach</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="resources.html" aria-current="true">Resources</a></li>
+      </ul>
+      <div class="site-nav__actions">
+        <a class="btn btn--primary btn--sm" href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<!-- header:end -->
+<main id="main" tabindex="-1">
+<section class="page-head surface-night">
+<svg class="page-head__arc" viewBox="0 0 400 300" preserveAspectRatio="xMaxYMin slice" aria-hidden="true" focusable="false"><path d="M0 300 A420 420 0 0 1 400 40" fill="none" stroke="rgba(255,255,255,.10)" stroke-width="1" vector-effect="non-scaling-stroke"/></svg>
+<div class="wrap page-head__inner">
+<nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="resources.html">Resources</a></li><li aria-current="page">Multi-factor sign-in, explained</li></ol></nav>
+<p class="label">Guide</p>
+<h1>Multi-factor <span class="nowrap">sign-in,</span> explained.</h1>
+<p class="lead">What it is, where to turn it on first, and how to choose between the ways of doing it.</p>
+</div>
+<div class="horizon" aria-hidden="true"></div>
+</section>
+<section class="section surface-paper">
+<div class="wrap">
+<div class="section__inner detail">
+<aside class="rail">
+<nav aria-labelledby="rail-title">
+<h2 class="rail__title" id="rail-title">On this page</h2>
+<ul class="rail__list" role="list">
+<li><a href="#what-it-is">What it is</a></li>
+<li><a href="#where-first">Where to turn it on first</a></li>
+<li><a href="#methods">The methods compared</a></li>
+<li><a href="#locked-out">Not getting locked out</a></li>
+<li><a href="#one-rule">The one rule</a></li>
+</ul>
+</nav>
+<div class="rail__related">
+<p class="label">Related</p>
+<p><a href="services.html#hardening">Setup and hardening</a></p>
+<p class="small">Multi-factor sign-in is part of setup and hardening.</p>
+</div>
+</aside>
+<article class="article">
+<h2 id="what-it-is">What it is</h2>
+<p>A password is something you know. Multi-factor sign-in adds a second step, usually something you have, such as your phone or a small security key.</p>
+<p>If someone steals or guesses the password, they still cannot sign in without the second step.</p>
+<h2 id="where-first">Where to turn it on first</h2>
+<ul class="list" role="list">
+<li>Email. Password resets for your other accounts arrive there, so whoever controls your email can reach the rest.</li>
+<li>Banking and payroll.</li>
+<li>Your password manager.</li>
+<li>Wherever your business files are stored.</li>
+<li>Every administrator account.</li>
+<li>Any way of reaching office computers from outside the office.</li>
+<li>For everyone in the business, including the owner.</li>
+</ul>
+<h2 id="methods">The methods compared</h2>
+<table class="table" role="table">
+<caption class="visually-hidden">Ways of doing multi-factor sign-in, compared</caption>
+<thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Method</th><th scope="col" role="columnheader">How it works</th><th scope="col" role="columnheader">Good to know</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th scope="row" role="rowheader" data-label="Method">Text message code</th><td role="cell" data-label="How it works">A code is sent to your phone by text.</td><td role="cell" data-label="Good to know">Better than a password alone. Texts can be redirected if someone takes over your phone number, so choose a stronger method where one is offered.</td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Method">Authenticator app</th><td role="cell" data-label="How it works">An app on your phone shows a short code that changes often.</td><td role="cell" data-label="Good to know">Works without a cell signal. Save the backup codes in case you lose the phone.</td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Method">Security key</th><td role="cell" data-label="How it works">A small device you plug in or tap.</td><td role="cell" data-label="Good to know">Very hard to trick, because the key checks that it is talking to the real site. Keep a spare.</td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Method">Passkey</th><td role="cell" data-label="How it works">Your phone or computer confirms it is you with a fingerprint, face or PIN.</td><td role="cell" data-label="Good to know">No password to type, and hard to phish. Check how it carries over to your other devices.</td></tr>
+</tbody>
+</table>
+<p>Security keys and passkeys are the strongest. An authenticator app comes next, then text message codes. Use the strongest option each service offers.</p>
+<h2 id="locked-out">Not getting locked out</h2>
+<ul class="list" role="list">
+<li>Save the backup codes somewhere safe, and not only on the phone that holds the app.</li>
+<li>Set up a second method where the service allows it.</li>
+<li>Decide now what you will do if the phone is lost or replaced.</li>
+</ul>
+<h2 id="one-rule">The one rule</h2>
+<div class="callout">
+<p>Never read a sign-in code to someone who calls or messages you, whoever they say they are. A code is for you to type into the site you are signing in to, and nowhere else.</p>
+<p>If a sign-in prompt appears that you did not start, deny it and change that password.</p>
+</div>
+<p class="small soft">This is general guidance. Every business is set up differently. Treat it as a starting point.</p>
+<nav class="pager" aria-label="More resources">
+<div class="pager__cell"><p class="label">Previous</p><p class="pager__title"><a href="resources.html">All resources</a></p></div>
+<div class="pager__cell"><p class="label">Next</p><p class="pager__title"><a href="guide-phishing.html">How to spot phishing and scams</a></p></div>
+</nav>
+</article>
+</div>
+</div>
+</section>
+</main>
+<!-- band:start -->
+<section class="band surface-night" aria-labelledby="band-title">
+  <div class="horizon" aria-hidden="true"></div>
+  <div class="wrap band__inner">
+    <div class="band__text">
+      <h2 id="band-title">Tell me how your business runs.</h2>
+      <p>Use the contact form and I will reply by email.</p>
+    </div>
+    <a class="btn btn--primary" href="contact.html">Get in touch</a>
+  </div>
+</section>
+<!-- band:end -->
+<!-- footer:start -->
+<footer class="site-footer surface-deep">
+  <div class="horizon" aria-hidden="true"></div>
+  <div class="wrap site-footer__inner">
+    <div class="site-footer__grid">
+      <div class="site-footer__brand">
+        <div class="brand">
+          <svg class="brand__mark" viewBox="0 0 48 48" width="32" height="32" aria-hidden="true" focusable="false"><path d="M5.21 24.16 A20 20 0 0 1 20.53 11.3 M27.47 11.3 A20 20 0 0 1 42.79 24.16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity=".6"/><path d="M24 3 L26.6 19.4 L37 22 L26.6 24.6 L24 39 L21.4 24.6 L11 22 L21.4 19.4 Z" fill="currentColor"/></svg>
+          <span class="brand__text">
+            <span class="brand__name">Northlight</span>
+            <span class="brand__sub">Security Group</span>
+          </span>
+        </div>
+        <p>Cybersecurity consulting for small businesses.</p>
+        <p class="small">Leland, North Carolina. In person in the Wilmington area. Remote anywhere online.</p>
+      </div>
+      <nav aria-labelledby="footer-services">
+        <p class="label" id="footer-services">Services</p>
+        <ul class="site-footer__list">
+          <li><a href="services.html#assessments">Security assessments</a></li>
+          <li><a href="services.html#hardening">Setup and hardening</a></li>
+          <li><a href="services.html#training">Staff training</a></li>
+          <li><a href="services.html#support">Ongoing support</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-firm">
+        <p class="label" id="footer-firm">Firm</p>
+        <ul class="site-footer__list">
+          <li><a href="approach.html">Approach</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="faq.html">Questions and answers</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-resources">
+        <p class="label" id="footer-resources">Resources</p>
+        <ul class="site-footer__list">
+          <li><a href="resources.html">All resources</a></li>
+          <li><a href="checklist.html">Security checklist</a></li>
+          <li><a href="guide-multi-factor.html" aria-current="page">Multi-factor sign-in</a></li>
+          <li><a href="guide-phishing.html">Phishing and scams</a></li>
+          <li><a href="guide-passwords.html">Passwords</a></li>
+          <li><a href="guide-backups.html">Backups</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="site-footer__base">
+      <p>© <span id="year">2026</span> Northlight Security Group · Leland, North Carolina</p>
+      <p>This site uses no cookies and no trackers.</p>
+    </div>
+  </div>
+</footer>
+<!-- footer:end -->
+</body>
+</html>
