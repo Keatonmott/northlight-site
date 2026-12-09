@@ -3136,3 +3136,11 @@ textarea:focus {
 @media print {
   .consent { display: none; }
 }
+
+/* package lists inside tiles */
+.tile ul { margin: .5rem 0 0; padding-left: 1.1em; }
+.tile li + li { margin-top: .45rem; }
+.tile ul + p { margin-top: 1rem; }
+
+#packages .plain { margin-top: 2rem; max-width: 46rem; }
+

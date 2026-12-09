@@ -216,6 +216,22 @@ document.addEventListener('DOMContentLoaded', function () {
       banner = document.createElement('section');
       banner.className = 'consent surface-night';
       banner.setAttribute('aria-label', 'Cookie choice');
+      if (!configured || gpc) {
+        // Nothing to choose: analytics are not set up, or the browser asked for no tracking.
+        banner.innerHTML =
+          '<div class="consent__inner">' +
+          '<p class="consent__text">' + (gpc
+            ? 'Your browser sends a Global Privacy Control signal, so analytics cookies stay off on this site.'
+            : 'This site does not use analytics or advertising cookies at the moment.') +
+          ' <a href="privacy.html#cookies">Privacy policy</a></p>' +
+          '<div class="consent__actions">' +
+          '<button type="button" class="btn btn--primary btn--sm consent__ok">OK</button>' +
+          '</div></div>';
+        document.body.appendChild(banner);
+        banner.querySelector('.consent__ok').addEventListener('click', closeBanner);
+        if (focus) banner.querySelector('.consent__ok').focus();
+        return;
+      }
       banner.innerHTML =
         '<div class="consent__inner">' +
         '<p class="consent__text">We would like to use Google Analytics cookies to see which pages are useful. ' +
