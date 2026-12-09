@@ -3144,3 +3144,12 @@ textarea:focus {
 
 #packages .plain { margin-top: 2rem; max-width: 46rem; }
 
+
+/* Company seal in the footer */
+.site-footer__seal {
+  display: block;
+  width: 112px;
+  height: auto;
+  opacity: 0.92;
+}
+
