@@ -160,7 +160,7 @@ document.addEventListener('DOMContentLoaded', function () {
   // G. Analytics consent. Google Analytics loads only after the visitor allows it.
   safely(function () {
     // Paste the GA4 measurement ID here (Admin > Data streams > your stream).
-    var GA_ID = 'G-XXXXXXXXXX';
+    var GA_ID = 'G-LSWXDMNNTP';
     var KEY = 'nl-analytics-consent';
     var configured = /^G-[A-Z0-9]+$/.test(GA_ID) && GA_ID !== 'G-XXXXXXXXXX';
     var gpc = navigator.globalPrivacyControl === true;
